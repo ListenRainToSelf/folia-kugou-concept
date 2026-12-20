@@ -1,0 +1,37 @@
+{
+  "folium": 2,
+  "id": "kugou-concept",
+  "name": "酷狗音乐概念版音源",
+  "version": "1.0.0",
+  "author": "ListenRainToSelf",
+  "description": "酷狗音乐概念版（lite）音源：沿用官方酷狗插件的全部能力（扫码登录、搜索、播放、逐字歌词、曲库、云盘、听歌排行、推荐、歌单改动），协议取自 EchoMusic 子模块 KuGouMusicApi 1.6.3，并新增概念版听歌历史云同步上报。",
+  "client": "client.mjs",
+  "main": "index.cjs",
+  "locales": "locales",
+  "preview": "preview.png",
+  "repository": "https://github.com/ListenRainToSelf/folia-kugou-concept",
+  "bugs": "https://github.com/ListenRainToSelf/folia-kugou-concept/issues",
+  "sources": [
+    {
+      "id": "kugou-concept",
+      "name": {
+        "zh-CN": "酷狗音乐概念版",
+        "en": "KuGou Music Concept"
+      },
+      "requires": [
+        "search@1",
+        "songs@1",
+        "playback.audio@1",
+        "reports@1",
+        "lyrics@1",
+        "auth@1",
+        "library@1",
+        "catalog@1",
+        "recommendations@1",
+        "mutations@1",
+        "covers@1"
+      ],
+      "certificateExceptions": ["fs.youthandroid2.kugou.com"]
+    }
+  ]
+}

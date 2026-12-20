@@ -1,0 +1,35 @@
+{
+  "name": "folia-kugou-concept-source",
+  "version": "1.0.0",
+  "private": true,
+  "description": "酷狗音乐概念版音源插件（Folium 2），协议来自 EchoMusic / KuGouMusicApi 的概念版实现。",
+  "license": "AGPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ListenRainToSelf/folia-kugou-concept.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ListenRainToSelf/folia-kugou-concept/issues"
+  },
+  "homepage": "https://github.com/ListenRainToSelf/folia-kugou-concept#readme",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/build.mjs --zip",
+    "test": "node --test test/*.test.mjs",
+    "test:live": "node --test test/live.test.mjs",
+    "probe": "node scripts/probe.mjs"
+  },
+  "devDependencies": {
+    "axios": "^1.7.9",
+    "big-integer": "^1.6.52",
+    "crypto-js": "^4.2.0",
+    "esbuild": "^0.25.0",
+    "fflate": "^0.8.2",
+    "form-data": "^4.0.0",
+    "node-forge": "1.4.4",
+    "pako": "^2.1.0",
+    "qrcode": "^1.5.4",
+    "typescript": "^5.7.2",
+    "url": "^0.11.4"
+  }
+}
